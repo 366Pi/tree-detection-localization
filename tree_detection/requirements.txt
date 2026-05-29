@@ -1,0 +1,9 @@
+tensorflow==2.19.0
+ultralytics
+opencv-python
+numpy
+matplotlib
+pillow
+pyyaml
+scikit-learn
+labelImg
