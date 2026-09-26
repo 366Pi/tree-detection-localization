@@ -1,0 +1,13 @@
+# ===== Core ====
+numpy>=1.21.0
+opencv-python>=4.7.0
+
+# ===== Machine Learning ====
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics
+
+# ===== API ====
+fastapi>=0.95.0
+uvicorn>=0.21.0
+python-multipart>=0.0.6  # For file uploads

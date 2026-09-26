@@ -1,0 +1,68 @@
+# ===== Virtual Environment ====
+venv/
+.env/
+
+# ===== Python ====
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Model Weights ====
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+!models/.gitkeep
+
+# ===== SAM2 Repo (cloned at setup) ====
+models/sam2_repo/
+
+# ===== Sample Images (if you add real geo-tagged ones) ====
+images/**
+
+# ===== tests ====
+tests/*
+
+# ===== Outputs ====
+outputs/annotated/*
+outputs/metadata/*
+outputs/masks/*
+!outputs/.gitkeep
+!outputs/annotated/.gitkeep
+!outputs/metadata/.gitkeep
+!outputs/masks/.gitkeep
+
+# ===== Uploads ====
+uploads/*
+!uploads/.gitkeep
+
+# ===== IDE ====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS ====
+.DS_Store
+Thumbs.db
+
+# ===== Logs ====
+*.log
+
+# ===== Large Files ====
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ===== Credentials ====
+*.env
+*.key
+credentials.json
+
+# ===== Docker ====
+docker-compose.override.yml
